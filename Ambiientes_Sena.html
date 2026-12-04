@@ -1,0 +1,113 @@
+<div class="d-flex gap-2">
+    <button type="button" class="btn btn-outline-secondary">
+        <i class="bi bi-file-earmark-excel me-1"></i>Exportar
+    </button>
+
+    <button type="button" class="btn btn-sena"
+            data-bs-toggle="modal"
+            data-bs-target="#modalMovimiento">
+        <i class="bi bi-arrow-left-right me-1"></i>
+        Registrar movimiento
+    </button>
+</div>
+
+<!-- Modal: registrar movimiento -->
+<div class="modal fade" id="modalMovimiento" tabindex="-1"
+     aria-labelledby="tituloMovimiento" aria-hidden="true">
+
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="tituloMovimiento">
+                    <i class="bi bi-arrow-left-right me-2"></i>
+                    Registrar movimiento de equipo
+                </h5>
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"></button>
+            </div>
+
+            <form id="formMovimiento">
+
+                <div class="modal-body">
+                    <div class="row g-3">
+
+                        <!-- Seleccionar equipo existente -->
+                        <div class="col-12">
+                            <label class="form-label">
+                                Seleccionar equipo
+                            </label>
+                            <select class="form-select" id="equipoMovimiento"
+                                    required>
+                                <option value="">Seleccione un equipo</option>
+                            </select>
+                        </div>
+
+                        <!-- Tipo de movimiento -->
+                        <div class="col-md-6">
+                            <label class="form-label">
+                                Tipo de movimiento
+                            </label>
+                            <select class="form-select" id="tipoMovimiento"
+                                    required>
+                                <option value="">Seleccione</option>
+                                <option value="Entrada">Entrada</option>
+                                <option value="Salida">Salida</option>
+                            </select>
+                        </div>
+
+                        <!-- Cantidad -->
+                        <div class="col-md-6">
+                            <label class="form-label">Cantidad</label>
+                            <input type="number" class="form-control"
+                                   id="cantidadMovimiento"
+                                   min="1" step="1" required>
+                        </div>
+
+                        <!-- Responsable -->
+                        <div class="col-md-6">
+                            <label class="form-label">Responsable</label>
+                            <input type="text" class="form-control"
+                                   id="responsableMovimiento"
+                                   placeholder="Nombre del responsable"
+                                   required>
+                        </div>
+
+                        <!-- Ubicación -->
+                        <div class="col-md-6">
+                            <label class="form-label">
+                                Ubicación o destino
+                            </label>
+                            <input type="text" class="form-control"
+                                   id="destinoMovimiento"
+                                   placeholder="Ej: Almacén, oficina, laboratorio">
+                        </div>
+
+                        <!-- Observaciones -->
+                        <div class="col-12">
+                            <label class="form-label">Observaciones</label>
+                            <textarea class="form-control"
+                                      id="observacionMovimiento"
+                                      rows="3"
+                                      placeholder="Detalles del movimiento"></textarea>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Cancelar
+                    </button>
+
+                    <button type="submit" class="btn btn-sena">
+                        <i class="bi bi-save me-1"></i>
+                        Guardar movimiento
+                    </button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</div>
