@@ -16,11 +16,11 @@ body {
     background-color: var(--sicet-azul-claro);
 }
 
-.texto-sena{
+.texto-sicet{
     color: var(--sicet-gris);
 }
 
-.btn-sena{
+.btn-sicet{
     --bs-btn-color:#fff;
     --bs-btn-bg:var(--sicet-gris);
     --bs-btn-border-color:var(--color-principal-cian);
